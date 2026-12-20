@@ -26,14 +26,14 @@ A complete list of my publications and preprints. For a shorter, curated set, se
   - arXiv preprint, 2026
   - This paper presents a large-scale study of hallucinated skill recommendation in LLM agents, characterizing when and why agents recommend skills that do not exist.
 
-- [MalSkillBench: A Runtime-Verified Benchmark of Malicious Agent Skills](https://arxiv.org/abs/2606.07131)
-![](https://img.shields.io/badge/arXiv-preprint-b31b1b?style=flat-square)
-  - **Wenbo Guo**, Wei Zeng, Chengwei Liu, Xiaojun Jia, Yijia Xu, Lei Tang, Yong Fang, Yang Liu
-  - arXiv preprint, 2026
-  - This paper presents MalSkillBench, the first runtime-verified benchmark of malicious agent skills—3,944 malicious skills labeled along a three-dimensional taxonomy—showing that detecting malicious skills requires reasoning jointly over task intent, code, and instructions.
-
 
 # 📝 Publications
+
+- [The Seen and the Unseen: Evaluating Malicious Skill Detectors with a Runtime-Verified Benchmark](https://arxiv.org/abs/2606.07131)
+![](https://img.shields.io/badge/CCF-A-red?style=flat-square)![](https://img.shields.io/badge/CORE-A*-red?style=flat-square)
+  - **Wenbo Guo**, Wei Zeng, Chengwei Liu, Xiaojun Jia, Yijia Xu, Lei Tang, Yong Fang, Yang Liu
+  - 49th International Conference on Software Engineering (ICSE), 2027
+  - This paper presents ToxiSkillBench, a runtime-verified benchmark that pairs 3,944 malicious agent skills with 3,994 benign ones over a 108-cell attack taxonomy, and shows that no existing malicious skill detector is reliable across the whole attack surface.
 
 - [Seeing Is Not Screening: Multimodal Hidden Instruction Attacks on Agent Skill Scanners]()
 ![](https://img.shields.io/badge/CCF-A-red?style=flat-square)![](https://img.shields.io/badge/CORE-A*-red?style=flat-square)

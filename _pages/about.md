@@ -25,6 +25,7 @@ His research interests include **supply chain security**, **open-source intellig
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Our paper "The Seen and the Unseen: Evaluating Malicious Skill Detectors with a Runtime-Verified Benchmark" was accepted by ICSE 2027!
 - *2026.10*: &nbsp;🎉🎉 Glad to be selected as a member of the [MSR 2027](https://2027.msrconf.org/) Junior Program Committee (Junior PC)! Submissions are warmly welcome!
 - *2026.09*: &nbsp;🎉🎉 One paper was accepted by NeurIPS 2026!
 - *2026.09*: &nbsp;🏆🏆 Our ISSTA 2026 paper "Characterizing and Repairing Obsolete Android GUI Tests under UI Evolution" received an ACM SIGSOFT Distinguished Paper Award (19 of 210 accepted papers)!
@@ -71,12 +72,6 @@ His research interests include **supply chain security**, **open-source intellig
   - arXiv preprint, 2026
   - This paper presents a large-scale study of hallucinated skill recommendation in LLM agents, characterizing when and why agents recommend skills that do not exist.
 
-- [MalSkillBench: A Runtime-Verified Benchmark of Malicious Agent Skills](https://arxiv.org/abs/2606.07131)
-![](https://img.shields.io/badge/arXiv-preprint-b31b1b?style=flat-square)
-  - **Wenbo Guo**, Wei Zeng, Chengwei Liu, Xiaojun Jia, Yijia Xu, Lei Tang, Yong Fang, Yang Liu
-  - arXiv preprint, 2026
-  - This paper presents MalSkillBench, the first runtime-verified benchmark of malicious agent skills—3,944 malicious skills labeled along a three-dimensional taxonomy—showing that detecting malicious skills requires reasoning jointly over task intent, code, and instructions.
-
 
 # 📝 Selected Publications
 
@@ -84,6 +79,12 @@ His research interests include **supply chain security**, **open-source intellig
 
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1"> -->
+
+- [The Seen and the Unseen: Evaluating Malicious Skill Detectors with a Runtime-Verified Benchmark](https://arxiv.org/abs/2606.07131)
+![](https://img.shields.io/badge/CCF-A-red?style=flat-square)![](https://img.shields.io/badge/CORE-A*-red?style=flat-square)
+  - **Wenbo Guo**, Wei Zeng, Chengwei Liu, Xiaojun Jia, Yijia Xu, Lei Tang, Yong Fang, Yang Liu
+  - 49th International Conference on Software Engineering (ICSE), 2027
+  - This paper presents ToxiSkillBench, a runtime-verified benchmark that pairs 3,944 malicious agent skills with 3,994 benign ones over a 108-cell attack taxonomy, and shows that no existing malicious skill detector is reliable across the whole attack surface.
 
 - [Seeing Is Not Screening: Multimodal Hidden Instruction Attacks on Agent Skill Scanners]()
 ![](https://img.shields.io/badge/CCF-A-red?style=flat-square)![](https://img.shields.io/badge/CORE-A*-red?style=flat-square)
@@ -172,7 +173,7 @@ His research interests include **supply chain security**, **open-source intellig
 - [**Maliverse**](https://www.maliverse.org/) is now online — a unified software supply chain & AI agent security platform that brings together three of our research tools:
   - **IntelliRadar**: pinpointing malicious packages from cyber threat intelligence (ICSE 2026).
   - **PyGuard**: knowledge-driven detection of malicious PyPI packages (USENIX Security 2026 & WWW 2026).
-  - **SkillGuard**: detection of malicious AI agent skills (MalSkillBench).
+  - **SkillGuard**: detection of malicious AI agent skills (ICSE 2027).
 
 
 # 📖 Educations
