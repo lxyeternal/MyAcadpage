@@ -82,7 +82,7 @@ His research interests include **supply chain security**, **open-source intellig
 
 - [The Seen and the Unseen: Evaluating Malicious Skill Detectors with a Runtime-Verified Benchmark](https://arxiv.org/abs/2606.07131)
 ![](https://img.shields.io/badge/CCF-A-red?style=flat-square)![](https://img.shields.io/badge/CORE-A*-red?style=flat-square)
-  - **Wenbo Guo**, Wei Zeng, Chengwei Liu, Xiaojun Jia, Yijia Xu, Lei Tang, Yong Fang, Yang Liu
+  - **Wenbo Guo**<sup>\*</sup>, Wei Zeng<sup>\*</sup>, Chengwei Liu, Xiaojun Jia, Yijia Xu, Lei Tang, Yong Fang, Yang Liu
   - 49th International Conference on Software Engineering (ICSE), 2027
   - This paper presents ToxiSkillBench, a runtime-verified benchmark that pairs 3,944 malicious agent skills with 3,994 benign ones over a 108-cell attack taxonomy, and shows that no existing malicious skill detector is reliable across the whole attack surface.
 
